@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-On-Premises-Cloud-Database?style=flat-square&logo=github&color=gold" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-On-Premises-Cloud-Database?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" />
   <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-On-Premises-Cloud-Database?style=flat-square&logo=github&color=blue" alt="GitHub Forks" />
   <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-On-Premises-Cloud-Database?style=flat-square&logo=github&color=green" alt="Last Commit" />
   <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-On-Premises-Cloud-Database?style=flat-square&color=orange" alt="License" />
@@ -72,9 +72,9 @@ The **on-premises/hybrid cloud database market** is estimated at **$15–20B ann
 
 ## Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to each project's stargazers page.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each project's stargazers page.*
 
-| Project | Stars | License | Description |
+| Project | GitHub_Stars | License | Description |
 |---------|-------|---------|-------------|
 | <a href="https://github.com/ClickHouse/ClickHouse/stargazers"><img src="https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white" alt="ClickHouse stars"/></a> **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** | 51,579 | Apache 2.0 | **Column-oriented OLAP database** for real-time analytics. Exceptional compression, vectorized query execution, and linear scalability. Supports SQL with ClickHouse dialect. Deployable on-prem, cloud, Kubernetes. Best for high-throughput analytical workloads, log/event analysis, and real-time dashboards. |
 | <a href="https://github.com/pingcap/tidb/stargazers"><img src="https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white" alt="TiDB stars"/></a> **[TiDB](https://github.com/pingcap/tidb)** | 40,843 | Apache 2.0 | **Cloud-native distributed SQL** with **MySQL 8.0 compatibility**—migrate apps with minimal code changes. Architecture separates compute (TiDB Server) from storage (TiKV row-based + TiFlash columnar for HTAP); Raft consensus for HA and automated failover. Deployable on-prem, cloud, or Kubernetes via TiDB Operator. Best for MySQL-compatible apps needing horizontal scalability and HTAP on-premises. |
